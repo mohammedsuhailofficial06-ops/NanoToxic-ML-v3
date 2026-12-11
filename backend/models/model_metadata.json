@@ -1,0 +1,54 @@
+{
+  "model_version": "NanoQSAR-X v8.0",
+  "champion_algorithm": "XGBoost",
+  "feature_columns": [
+    "core_size_nm",
+    "hydrodynamic_size_nm",
+    "sv_ratio",
+    "zeta_pristine_mv",
+    "zeta_bio_mv",
+    "dosage_ug_ml",
+    "log_dosage",
+    "bandgap_eg_ev",
+    "conduction_band_ec_ev",
+    "redox_overlap_score",
+    "electronegativity",
+    "dissolution_kdiss",
+    "opsonin_index",
+    "cell_sensitivity",
+    "phagocytic_index"
+  ],
+  "h_star_threshold": 0.025,
+  "metrics": {
+    "cytotox_test_auc": 0.9899,
+    "ros_test_auc": 0.9791,
+    "ic50_test_r2": 0.9576,
+    "ic50_test_rmse": 0.1578
+  },
+  "benchmarks": [
+    {
+      "Algorithm": "RandomForest",
+      "CV5_ROC_AUC": 0.9886,
+      "Test_Accuracy": 0.9229,
+      "Test_ROC_AUC": 0.9877,
+      "Test_F1": 0.9228,
+      "Y_Rand_AUC": 0.5022
+    },
+    {
+      "Algorithm": "XGBoost",
+      "CV5_ROC_AUC": 0.9903,
+      "Test_Accuracy": 0.9271,
+      "Test_ROC_AUC": 0.9899,
+      "Test_F1": 0.9272,
+      "Y_Rand_AUC": 0.5022
+    },
+    {
+      "Algorithm": "LightGBM",
+      "CV5_ROC_AUC": 0.9899,
+      "Test_Accuracy": 0.9271,
+      "Test_ROC_AUC": 0.9887,
+      "Test_F1": 0.9266,
+      "Y_Rand_AUC": 0.5022
+    }
+  ]
+}
